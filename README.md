@@ -1,6 +1,6 @@
 <a href="https://jeromedesmares.dev/en"><img src="assets/hero.png" width="100%" alt="I build products. Everything is online. Jérôme Desmares, entrepreneur and Engineering Manager. Open jeromedesmares.dev." /></a>
 
-Products I code alone, websites delivered for clients, and two games built for the fun of it.
+Products I code alone, websites delivered for clients, and three games built for the fun of it, two of them on iPhone and Android.
 
 ## What I build
 
@@ -27,12 +27,17 @@ A private coaching studio in central Nice: programmes, coaches and session booki
 **[La Bastide de Monique](https://www.bastidedemonique.fr)** &nbsp;<samp>BED AND BREAKFAST</samp><br>
 A four-room bed and breakfast in Flassans-sur-Issole, Provence: rooms, rates and stay enquiries.
 
-## The Destiny series
+## Games
 
 <a href="https://bballdestiny.com"><img src="assets/bball-destiny.png" width="100%" alt="Play Bball Destiny" /></a>
 
 <samp>BASKETBALL · NBA CAREER SIMULATOR · FREE</samp><br>
-Start at 16, make the calls and see how far your career goes, from high school to the Hall of Fame. Play it on [bballdestiny.com](https://bballdestiny.com).
+Start at 16, make the calls and see how far your career goes, from high school to the Hall of Fame. Play it on [bballdestiny.com](https://bballdestiny.com), or in the app on the [App Store](https://apps.apple.com/app/id6819627656) and [Google Play](https://play.google.com/store/apps/details?id=com.bballdestiny.app). Rated 4.8 on the App Store.
+
+<a href="https://playcloseout.com"><img src="assets/closeout.png" width="100%" alt="Play Closeout" /></a>
+
+<samp>BASKETBALL · DAILY NBA GUESSING GAME · FREE</samp><br>
+One secret NBA player a day, and each guess gets a rank of how close it is. Launched in December 2026 on [playcloseout.com](https://playcloseout.com), the [App Store](https://apps.apple.com/app/id6841184654) and [Google Play](https://play.google.com/store/apps/details?id=com.closeout).
 
 <a href="https://jeromedesmares.dev/en/br-destiny"><img src="assets/br-destiny.png" width="100%" alt="Play BR Destiny" /></a>
 
